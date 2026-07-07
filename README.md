@@ -1,13 +1,13 @@
 # Azure Terraform Lab
-##Overview
+## Overview
 This project demonstrates provisioning Azure infrastructure using Terraform.
 The environment includes networking, security controls, and a Windows Server virtual machine deployed entirely through Infrastructure as Code (IaC).
-##Technologies Used
+## Technologies Used
 - Microsoft Azure
 - Terraform
 - Azure CLI
 - Windows Server 2022
-##Resources Deployed
+## Resources Deployed
 - Resource Group
 - Virtual Network
 - Subnet
@@ -15,12 +15,15 @@ The environment includes networking, security controls, and a Windows Server vir
 - Public IP
 - Network Interface
 - Windows Server 2022 VM
-##Deployment Workflow
+## Deployment Workflow
+````
 terraform init
 terraform validate
 terraform plan
 terraform apply
-##Challenges Encountered
+````
+
+## Challenges Encountered
 
 ### Azure Policy Restriction
 
@@ -34,10 +37,29 @@ The initial Standard_B2s VM deployment failed due to regional capacity restricti
 
 Remote Desktop access required validating NSG configuration and confirming networking resources were correctly associated.
 
-##Skills Demonstrated
+## Skills Demonstrated
 - Infrastructure as Code (IaC)
 - Terraform
 - Azure Networking
 - Cloud Infrastructure Deployment
 - Windows Server Administration
 - Azure Troubleshooting
+
+## Screenshots
+
+#### Virtual Machine Overview
+
+![VM Overview](/screenshots/overview1.png)
+![VM Overview](/screenshots/overview2.png)
+---
+#### Resource Group
+![Resource Group Screenshot](/screenshots/RG.png)
+---
+#### Network Security Group
+![nsg Screenshot](/screenshots/nsg.png)
+---
+#### Subnet
+![subnet Screenshot](/screenshots/subnet.png)
+---
+#### Virtual Network
+![vnet Screenshot](/screenshots/vnet.png)
