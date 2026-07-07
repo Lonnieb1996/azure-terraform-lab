@@ -12,8 +12,8 @@ provider "azurerm" {
 }
 
 resource "azurerm_resource_group" "cloudops_lab" {
-  name     = "rg-cloudops-lab"
-  location = "Central US"
+  name     = var.resource_group_name
+  location = var.location
 }
 
 resource "azurerm_virtual_network" "cloudops_vnet" {
@@ -68,8 +68,14 @@ resource "azurerm_windows_virtual_machine" "cloudops_vm" {
   location            = azurerm_resource_group.cloudops_lab.location
   size                = "Standard_D2s_v3"
 
-  admin_username = "azureadmin"
-  admin_password = "REDACTED_PASSWORD"
+  admin_username = var.admin_username
+  admin_password = var.admin_password
+
+  lifecycle {
+    ignore_changes = [
+      admin_password
+    ]
+  }
 
   network_interface_ids = [
     azurerm_network_interface.cloudops_nic.id

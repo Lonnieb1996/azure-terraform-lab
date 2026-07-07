@@ -63,3 +63,30 @@ Remote Desktop access required validating NSG configuration and confirming netwo
 ---
 #### Virtual Network
 ![vnet Screenshot](/screenshots/vnet.png)
+
+## Azure Monitoring Implementation
+
+Implemented Azure Monitor integration using Terraform.
+
+### Components Added
+- Azure Monitor Agent
+- Log Analytics Workspace
+- Data Collection Rule (DCR)
+- VM Data Collection Rule Association
+
+### Collected Metrics
+- Processor utilization
+- Available memory
+
+### Monitoring Architecture
+
+Windows Server VM
+        |
+        v
+Azure Monitor Agent
+        |
+        v
+Data Collection Rule
+        |
+        v
+Log Analytics Workspace
